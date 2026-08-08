@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+*_prompt.txt
+*_prompt.json
