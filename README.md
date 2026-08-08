@@ -23,7 +23,7 @@ Requires `ffmpeg` and `ffprobe`. Nothing else — no model to download, no API
 key, no GPU.
 
 ```bash
-git clone https://github.com/LL-Station/kinetic-multicam.git
+git clone https://github.com/lamleonard0707-oss/kinetic-multicam.git
 cd kinetic-multicam
 python3 scripts/analyze.py your-video.mp4
 ```
@@ -32,7 +32,7 @@ To use it as an [Agent Skill](https://code.claude.com/docs/en/skills) so you can
 just say *"run kinetic multicam on my-video.mp4"*:
 
 ```bash
-git clone https://github.com/LL-Station/kinetic-multicam.git \
+git clone https://github.com/lamleonard0707-oss/kinetic-multicam.git \
   ~/.claude/skills/kinetic-multicam
 ```
 
