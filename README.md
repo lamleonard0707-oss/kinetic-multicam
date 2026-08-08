@@ -8,8 +8,6 @@ You film once, phone on a table, camera never moves. This works out where you
 breathed, puts the camera cuts on those breaths, and writes the whole
 video-to-video prompt for you.
 
-<img width="640" alt="one take in, camera moves out" src="docs/before-after.jpg">
-
 ## Why cut on breaths
 
 Cut in the middle of a sentence and the viewer feels the edit — the picture
